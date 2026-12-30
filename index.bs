@@ -80,7 +80,7 @@ url: https://storage.spec.whatwg.org/#obtain-a-storage-key-for-non-storage-purpo
 
 	<h3 id="change-default-clipboard-ops">Changing Default Clipboard Operations</h3>
 
-		There are many scenarios where it is desireable to change the default clipboard
+		There are many scenarios where it is desirable to change the default clipboard
 		operations (cut/copy/paste). Here are a few examples:
 
 		<ul>
@@ -117,7 +117,7 @@ url: https://storage.spec.whatwg.org/#obtain-a-storage-key-for-non-storage-purpo
 		to be kept in sync between the two devices.
 
 		One important aspect of this use case is that it requires access to the
-		clipboard in the absense of a user gesture or interaction.
+		clipboard in the absence of a user gesture or interaction.
 
 		<div class="example">
 		To copy the clipboard data from a remote device to the local clipboard, a web
@@ -490,7 +490,7 @@ url: https://storage.spec.whatwg.org/#obtain-a-storage-key-for-non-storage-purpo
 			* The action that triggers the event is invoked from the user-agent's
 				own user interface, e.g. a "Paste" menu entry or shortcut key.
 			* The script that triggers the action is running on a site which through
-				an implementation-dependant mechanism is given permission to read
+				an implementation-dependent mechanism is given permission to read
 				data from the clipboard.
 			* The action that triggers the event is triggered in an app with
 				permissions to read the clipboard.
@@ -1791,7 +1791,7 @@ url: https://storage.spec.whatwg.org/#obtain-a-storage-key-for-non-storage-purpo
 		user agents may choose to provide a method for the user to disable this API or
 		to configure which sites are allowed to access it.
 
-	<h3 id="privacy-async">Privacy and the Asychronous Clipboard API</h3>
+	<h3 id="privacy-async">Privacy and the Asynchronous Clipboard API</h3>
 
 		The Asynchronous Clipboard API is a powerful feature because it can allow access
 		to the clipboard data from any script (access is not restricted to Clipboard Event
