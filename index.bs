@@ -560,7 +560,7 @@ url: https://storage.spec.whatwg.org/#obtain-a-storage-key-for-non-storage-purpo
 
 	Note: The Clipboard Event APIs are synchronous, so they are limited in what they can
 	do. Actions which are potentially blocking (like asking for permission or
-	transcoding a image) are not supported by these APIs. See [[#async-clipboard-api]]
+	transcoding an image) are not supported by these APIs. See [[#async-clipboard-api]]
 	for a more powerful API that can support blocking or other time-consuming
 	actions.
 
